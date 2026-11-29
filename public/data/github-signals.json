@@ -37,7 +37,7 @@
     "latestReleaseDate": "2026-11-19T10:33:35Z",
     "latestReleaseName": "3.9.5",
     "pushedAt": "2026-11-23T09:13:42Z",
-    "fetchedAt": "2026-11-28T05:06:32.539Z"
+    "fetchedAt": "2026-11-29T04:04:49.972Z"
   },
   {
     "competitorId": "apigee",
@@ -59,7 +59,7 @@
     "latestReleaseDate": "2026-11-23T17:55:04Z",
     "latestReleaseName": "spanner: v9.1.1",
     "pushedAt": "2026-11-27T18:42:49Z",
-    "fetchedAt": "2026-11-28T05:06:33.102Z"
+    "fetchedAt": "2026-11-29T04:04:50.531Z"
   },
   {
     "competitorId": "mulesoft",
@@ -78,7 +78,7 @@
     "latestReleaseDate": null,
     "latestReleaseName": null,
     "pushedAt": "2026-06-08T12:57:37Z",
-    "fetchedAt": "2026-11-28T05:06:33.651Z"
+    "fetchedAt": "2026-11-29T04:04:51.086Z"
   },
   {
     "competitorId": "solo",
@@ -99,6 +99,6 @@
     "latestReleaseDate": "2026-11-25T19:35:19Z",
     "latestReleaseName": "v1.22.10",
     "pushedAt": "2026-11-25T19:35:18Z",
-    "fetchedAt": "2026-11-28T05:06:34.289Z"
+    "fetchedAt": "2026-11-29T04:04:51.651Z"
   }
 ]

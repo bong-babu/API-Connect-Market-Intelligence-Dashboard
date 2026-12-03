@@ -5,10 +5,10 @@
     "repo": "kong",
     "fullName": "Kong/kong",
     "description": "🦍 The API and AI Gateway",
-    "stars": 44440,
+    "stars": 44442,
     "forks": 5256,
     "openIssues": 237,
-    "watchers": 44440,
+    "watchers": 44442,
     "language": "Lua",
     "topics": [
       "ai",
@@ -37,7 +37,7 @@
     "latestReleaseDate": "2026-11-19T10:33:35Z",
     "latestReleaseName": "3.9.5",
     "pushedAt": "2026-11-23T09:13:42Z",
-    "fetchedAt": "2026-12-02T18:41:45.015Z"
+    "fetchedAt": "2026-12-03T22:25:41.029Z"
   },
   {
     "competitorId": "apigee",
@@ -47,7 +47,7 @@
     "description": "Google Cloud Client Library for Node.js",
     "stars": 3216,
     "forks": 739,
-    "openIssues": 735,
+    "openIssues": 731,
     "watchers": 3216,
     "language": "TypeScript",
     "topics": [
@@ -55,11 +55,11 @@
       "nodejs"
     ],
     "htmlUrl": "https://github.com/googleapis/google-cloud-node",
-    "latestReleaseTag": "spanner-v9.1.1",
-    "latestReleaseDate": "2026-11-23T17:55:04Z",
-    "latestReleaseName": "spanner: v9.1.1",
-    "pushedAt": "2026-12-02T16:49:31Z",
-    "fetchedAt": "2026-12-02T18:41:45.659Z"
+    "latestReleaseTag": "reviews-v0.10.0",
+    "latestReleaseDate": "2026-12-03T17:38:15Z",
+    "latestReleaseName": "reviews: v0.10.0",
+    "pushedAt": "2026-12-03T22:08:36Z",
+    "fetchedAt": "2026-12-03T22:25:41.727Z"
   },
   {
     "competitorId": "mulesoft",
@@ -78,7 +78,7 @@
     "latestReleaseDate": null,
     "latestReleaseName": null,
     "pushedAt": "2026-06-08T12:57:37Z",
-    "fetchedAt": "2026-12-02T18:41:46.338Z"
+    "fetchedAt": "2026-12-03T22:25:42.335Z"
   },
   {
     "competitorId": "solo",
@@ -99,6 +99,6 @@
     "latestReleaseDate": "2026-11-25T19:35:19Z",
     "latestReleaseName": "v1.22.10",
     "pushedAt": "2026-12-02T02:18:46Z",
-    "fetchedAt": "2026-12-02T18:41:47.035Z"
+    "fetchedAt": "2026-12-03T22:25:42.998Z"
   }
 ]

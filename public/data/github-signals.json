@@ -5,10 +5,10 @@
     "repo": "kong",
     "fullName": "Kong/kong",
     "description": "🦍 The API and AI Gateway",
-    "stars": 44482,
-    "forks": 5261,
+    "stars": 44489,
+    "forks": 5262,
     "openIssues": 245,
-    "watchers": 44482,
+    "watchers": 44489,
     "language": "Lua",
     "topics": [
       "ai",
@@ -36,8 +36,8 @@
     "latestReleaseTag": "3.9.5",
     "latestReleaseDate": "2026-11-19T10:33:35Z",
     "latestReleaseName": "3.9.5",
-    "pushedAt": "2026-11-23T09:13:42Z",
-    "fetchedAt": "2026-12-14T11:08:50.617Z"
+    "pushedAt": "2026-12-15T15:04:06Z",
+    "fetchedAt": "2026-12-15T17:10:39.434Z"
   },
   {
     "competitorId": "apigee",
@@ -46,8 +46,8 @@
     "fullName": "googleapis/google-cloud-node",
     "description": "Google Cloud Client Library for Node.js",
     "stars": 3217,
-    "forks": 747,
-    "openIssues": 746,
+    "forks": 748,
+    "openIssues": 743,
     "watchers": 3217,
     "language": "TypeScript",
     "topics": [
@@ -55,11 +55,11 @@
       "nodejs"
     ],
     "htmlUrl": "https://github.com/googleapis/google-cloud-node",
-    "latestReleaseTag": "cloudbuild-v6.7.0",
-    "latestReleaseDate": "2026-12-09T16:32:02Z",
-    "latestReleaseName": "cloudbuild: v6.7.0",
-    "pushedAt": "2026-12-14T09:53:40Z",
-    "fetchedAt": "2026-12-14T11:08:51.202Z"
+    "latestReleaseTag": "admanager-v1.0.0",
+    "latestReleaseDate": "2026-12-14T21:02:10Z",
+    "latestReleaseName": "admanager: v1.0.0",
+    "pushedAt": "2026-12-15T16:23:50Z",
+    "fetchedAt": "2026-12-15T17:10:40.050Z"
   },
   {
     "competitorId": "mulesoft",
@@ -78,7 +78,7 @@
     "latestReleaseDate": null,
     "latestReleaseName": null,
     "pushedAt": "2026-06-08T12:57:37Z",
-    "fetchedAt": "2026-12-14T11:08:51.778Z"
+    "fetchedAt": "2026-12-15T17:10:40.645Z"
   },
   {
     "competitorId": "solo",
@@ -99,6 +99,6 @@
     "latestReleaseDate": "2026-11-25T19:35:19Z",
     "latestReleaseName": "v1.22.10",
     "pushedAt": "2026-12-11T16:34:45Z",
-    "fetchedAt": "2026-12-14T11:08:52.466Z"
+    "fetchedAt": "2026-12-15T17:10:41.326Z"
   }
 ]

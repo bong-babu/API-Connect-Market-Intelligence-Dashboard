@@ -5,10 +5,10 @@
     "repo": "kong",
     "fullName": "Kong/kong",
     "description": "🦍 The API and AI Gateway",
-    "stars": 44489,
-    "forks": 5262,
-    "openIssues": 245,
-    "watchers": 44489,
+    "stars": 44495,
+    "forks": 5263,
+    "openIssues": 246,
+    "watchers": 44495,
     "language": "Lua",
     "topics": [
       "ai",
@@ -37,7 +37,7 @@
     "latestReleaseDate": "2026-11-19T10:33:35Z",
     "latestReleaseName": "3.9.5",
     "pushedAt": "2026-12-15T15:04:06Z",
-    "fetchedAt": "2026-12-15T17:10:39.434Z"
+    "fetchedAt": "2026-12-16T10:23:12.792Z"
   },
   {
     "competitorId": "apigee",
@@ -47,7 +47,7 @@
     "description": "Google Cloud Client Library for Node.js",
     "stars": 3217,
     "forks": 748,
-    "openIssues": 743,
+    "openIssues": 744,
     "watchers": 3217,
     "language": "TypeScript",
     "topics": [
@@ -55,11 +55,11 @@
       "nodejs"
     ],
     "htmlUrl": "https://github.com/googleapis/google-cloud-node",
-    "latestReleaseTag": "admanager-v1.0.0",
-    "latestReleaseDate": "2026-12-14T21:02:10Z",
-    "latestReleaseName": "admanager: v1.0.0",
-    "pushedAt": "2026-12-15T16:23:50Z",
-    "fetchedAt": "2026-12-15T17:10:40.050Z"
+    "latestReleaseTag": "places-v3.3.0",
+    "latestReleaseDate": "2026-12-15T22:20:17Z",
+    "latestReleaseName": "places: v3.3.0",
+    "pushedAt": "2026-12-16T05:24:20Z",
+    "fetchedAt": "2026-12-16T10:23:13.506Z"
   },
   {
     "competitorId": "mulesoft",
@@ -78,7 +78,7 @@
     "latestReleaseDate": null,
     "latestReleaseName": null,
     "pushedAt": "2026-06-08T12:57:37Z",
-    "fetchedAt": "2026-12-15T17:10:40.645Z"
+    "fetchedAt": "2026-12-16T10:23:14.155Z"
   },
   {
     "competitorId": "solo",
@@ -95,10 +95,10 @@
       "sec"
     ],
     "htmlUrl": "https://github.com/solo-io/gloo",
-    "latestReleaseTag": "v1.22.10",
-    "latestReleaseDate": "2026-11-25T19:35:19Z",
-    "latestReleaseName": "v1.22.10",
-    "pushedAt": "2026-12-11T16:34:45Z",
-    "fetchedAt": "2026-12-15T17:10:41.326Z"
+    "latestReleaseTag": "v1.22.11",
+    "latestReleaseDate": "2026-12-15T18:48:11Z",
+    "latestReleaseName": "v1.22.11",
+    "pushedAt": "2026-12-15T18:49:56Z",
+    "fetchedAt": "2026-12-16T10:23:14.816Z"
   }
 ]

@@ -5,10 +5,10 @@
     "repo": "kong",
     "fullName": "Kong/kong",
     "description": "🦍 The API and AI Gateway",
-    "stars": 44495,
-    "forks": 5263,
+    "stars": 44500,
+    "forks": 5262,
     "openIssues": 246,
-    "watchers": 44495,
+    "watchers": 44500,
     "language": "Lua",
     "topics": [
       "ai",
@@ -37,7 +37,7 @@
     "latestReleaseDate": "2026-11-19T10:33:35Z",
     "latestReleaseName": "3.9.5",
     "pushedAt": "2026-12-15T15:04:06Z",
-    "fetchedAt": "2026-12-16T10:23:12.792Z"
+    "fetchedAt": "2026-12-17T03:38:09.973Z"
   },
   {
     "competitorId": "apigee",
@@ -46,8 +46,8 @@
     "fullName": "googleapis/google-cloud-node",
     "description": "Google Cloud Client Library for Node.js",
     "stars": 3217,
-    "forks": 748,
-    "openIssues": 744,
+    "forks": 745,
+    "openIssues": 739,
     "watchers": 3217,
     "language": "TypeScript",
     "topics": [
@@ -55,11 +55,11 @@
       "nodejs"
     ],
     "htmlUrl": "https://github.com/googleapis/google-cloud-node",
-    "latestReleaseTag": "places-v3.3.0",
-    "latestReleaseDate": "2026-12-15T22:20:17Z",
-    "latestReleaseName": "places: v3.3.0",
-    "pushedAt": "2026-12-16T05:24:20Z",
-    "fetchedAt": "2026-12-16T10:23:13.506Z"
+    "latestReleaseTag": "grafeas-v7.2.1",
+    "latestReleaseDate": "2026-12-16T21:58:50Z",
+    "latestReleaseName": "grafeas: v7.2.1",
+    "pushedAt": "2026-12-16T22:05:11Z",
+    "fetchedAt": "2026-12-17T03:38:10.647Z"
   },
   {
     "competitorId": "mulesoft",
@@ -78,7 +78,7 @@
     "latestReleaseDate": null,
     "latestReleaseName": null,
     "pushedAt": "2026-06-08T12:57:37Z",
-    "fetchedAt": "2026-12-16T10:23:14.155Z"
+    "fetchedAt": "2026-12-17T03:38:11.217Z"
   },
   {
     "competitorId": "solo",
@@ -98,7 +98,7 @@
     "latestReleaseTag": "v1.22.11",
     "latestReleaseDate": "2026-12-15T18:48:11Z",
     "latestReleaseName": "v1.22.11",
-    "pushedAt": "2026-12-15T18:49:56Z",
-    "fetchedAt": "2026-12-16T10:23:14.816Z"
+    "pushedAt": "2026-12-16T12:30:20Z",
+    "fetchedAt": "2026-12-17T03:38:11.890Z"
   }
 ]

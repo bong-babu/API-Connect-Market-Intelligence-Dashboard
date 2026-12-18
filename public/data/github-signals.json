@@ -5,10 +5,10 @@
     "repo": "kong",
     "fullName": "Kong/kong",
     "description": "🦍 The API and AI Gateway",
-    "stars": 44500,
-    "forks": 5262,
-    "openIssues": 246,
-    "watchers": 44500,
+    "stars": 44504,
+    "forks": 5261,
+    "openIssues": 247,
+    "watchers": 44504,
     "language": "Lua",
     "topics": [
       "ai",
@@ -37,7 +37,7 @@
     "latestReleaseDate": "2026-11-19T10:33:35Z",
     "latestReleaseName": "3.9.5",
     "pushedAt": "2026-12-15T15:04:06Z",
-    "fetchedAt": "2026-12-17T03:38:09.973Z"
+    "fetchedAt": "2026-12-18T02:51:48.046Z"
   },
   {
     "competitorId": "apigee",
@@ -45,10 +45,10 @@
     "repo": "google-cloud-node",
     "fullName": "googleapis/google-cloud-node",
     "description": "Google Cloud Client Library for Node.js",
-    "stars": 3217,
-    "forks": 745,
-    "openIssues": 739,
-    "watchers": 3217,
+    "stars": 3218,
+    "forks": 747,
+    "openIssues": 746,
+    "watchers": 3218,
     "language": "TypeScript",
     "topics": [
       "google-cloud",
@@ -58,8 +58,8 @@
     "latestReleaseTag": "grafeas-v7.2.1",
     "latestReleaseDate": "2026-12-16T21:58:50Z",
     "latestReleaseName": "grafeas: v7.2.1",
-    "pushedAt": "2026-12-16T22:05:11Z",
-    "fetchedAt": "2026-12-17T03:38:10.647Z"
+    "pushedAt": "2026-12-17T18:26:23Z",
+    "fetchedAt": "2026-12-18T02:51:48.644Z"
   },
   {
     "competitorId": "mulesoft",
@@ -78,7 +78,7 @@
     "latestReleaseDate": null,
     "latestReleaseName": null,
     "pushedAt": "2026-06-08T12:57:37Z",
-    "fetchedAt": "2026-12-17T03:38:11.217Z"
+    "fetchedAt": "2026-12-18T02:51:49.229Z"
   },
   {
     "competitorId": "solo",
@@ -99,6 +99,6 @@
     "latestReleaseDate": "2026-12-15T18:48:11Z",
     "latestReleaseName": "v1.22.11",
     "pushedAt": "2026-12-16T12:30:20Z",
-    "fetchedAt": "2026-12-17T03:38:11.890Z"
+    "fetchedAt": "2026-12-18T02:51:49.924Z"
   }
 ]

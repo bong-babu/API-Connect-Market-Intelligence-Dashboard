@@ -5,10 +5,10 @@
     "repo": "kong",
     "fullName": "Kong/kong",
     "description": "🦍 The API and AI Gateway",
-    "stars": 44507,
-    "forks": 5260,
-    "openIssues": 250,
-    "watchers": 44507,
+    "stars": 44515,
+    "forks": 5261,
+    "openIssues": 252,
+    "watchers": 44515,
     "language": "Lua",
     "topics": [
       "ai",
@@ -37,7 +37,7 @@
     "latestReleaseDate": "2026-11-19T10:33:35Z",
     "latestReleaseName": "3.9.5",
     "pushedAt": "2026-12-15T15:04:06Z",
-    "fetchedAt": "2026-12-19T02:48:26.929Z"
+    "fetchedAt": "2026-12-20T02:30:21.299Z"
   },
   {
     "competitorId": "apigee",
@@ -45,10 +45,10 @@
     "repo": "google-cloud-node",
     "fullName": "googleapis/google-cloud-node",
     "description": "Google Cloud Client Library for Node.js",
-    "stars": 3218,
+    "stars": 3219,
     "forks": 747,
-    "openIssues": 749,
-    "watchers": 3218,
+    "openIssues": 748,
+    "watchers": 3219,
     "language": "TypeScript",
     "topics": [
       "google-cloud",
@@ -59,7 +59,7 @@
     "latestReleaseDate": "2026-12-16T21:58:50Z",
     "latestReleaseName": "grafeas: v7.2.1",
     "pushedAt": "2026-12-19T02:10:32Z",
-    "fetchedAt": "2026-12-19T02:48:27.558Z"
+    "fetchedAt": "2026-12-20T02:30:21.852Z"
   },
   {
     "competitorId": "mulesoft",
@@ -67,10 +67,10 @@
     "repo": "mule",
     "fullName": "mulesoft/mule",
     "description": "Mule Community Edition",
-    "stars": 499,
+    "stars": 500,
     "forks": 688,
     "openIssues": 15,
-    "watchers": 499,
+    "watchers": 500,
     "language": "Java",
     "topics": [],
     "htmlUrl": "https://github.com/mulesoft/mule",
@@ -78,7 +78,7 @@
     "latestReleaseDate": null,
     "latestReleaseName": null,
     "pushedAt": "2026-06-08T12:57:37Z",
-    "fetchedAt": "2026-12-19T02:48:28.142Z"
+    "fetchedAt": "2026-12-20T02:30:22.413Z"
   },
   {
     "competitorId": "solo",
@@ -99,6 +99,6 @@
     "latestReleaseDate": "2026-12-15T18:48:11Z",
     "latestReleaseName": "v1.22.11",
     "pushedAt": "2026-12-18T15:26:33Z",
-    "fetchedAt": "2026-12-19T02:48:28.802Z"
+    "fetchedAt": "2026-12-20T02:30:23.094Z"
   }
 ]

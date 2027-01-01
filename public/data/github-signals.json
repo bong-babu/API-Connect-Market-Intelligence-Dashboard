@@ -5,10 +5,10 @@
     "repo": "kong",
     "fullName": "Kong/kong",
     "description": "🦍 The API and AI Gateway",
-    "stars": 44589,
+    "stars": 44596,
     "forks": 5266,
-    "openIssues": 259,
-    "watchers": 44589,
+    "openIssues": 261,
+    "watchers": 44596,
     "language": "Lua",
     "topics": [
       "ai",
@@ -37,7 +37,7 @@
     "latestReleaseDate": "2026-11-19T10:33:35Z",
     "latestReleaseName": "3.9.5",
     "pushedAt": "2026-12-25T07:17:52Z",
-    "fetchedAt": "2026-12-31T03:58:59.471Z"
+    "fetchedAt": "2027-01-01T04:13:36.949Z"
   },
   {
     "competitorId": "apigee",
@@ -45,10 +45,10 @@
     "repo": "google-cloud-node",
     "fullName": "googleapis/google-cloud-node",
     "description": "Google Cloud Client Library for Node.js",
-    "stars": 3227,
-    "forks": 755,
-    "openIssues": 754,
-    "watchers": 3227,
+    "stars": 3228,
+    "forks": 758,
+    "openIssues": 755,
+    "watchers": 3228,
     "language": "TypeScript",
     "topics": [
       "google-cloud",
@@ -59,7 +59,7 @@
     "latestReleaseDate": "2026-12-16T21:58:50Z",
     "latestReleaseName": "grafeas: v7.2.1",
     "pushedAt": "2026-12-31T03:03:47Z",
-    "fetchedAt": "2026-12-31T03:59:00.091Z"
+    "fetchedAt": "2027-01-01T04:13:37.559Z"
   },
   {
     "competitorId": "mulesoft",
@@ -78,7 +78,7 @@
     "latestReleaseDate": null,
     "latestReleaseName": null,
     "pushedAt": "2026-06-08T12:57:37Z",
-    "fetchedAt": "2026-12-31T03:59:00.761Z"
+    "fetchedAt": "2027-01-01T04:13:38.082Z"
   },
   {
     "competitorId": "solo",
@@ -88,7 +88,7 @@
     "description": "The Cloud-Native API Gateway and AI Gateway",
     "stars": 174,
     "forks": 11,
-    "openIssues": 1823,
+    "openIssues": 1826,
     "watchers": 174,
     "language": "Go",
     "topics": [
@@ -98,7 +98,7 @@
     "latestReleaseTag": "v1.22.11",
     "latestReleaseDate": "2026-12-15T18:48:11Z",
     "latestReleaseName": "v1.22.11",
-    "pushedAt": "2026-12-24T14:54:08Z",
-    "fetchedAt": "2026-12-31T03:59:01.483Z"
+    "pushedAt": "2026-12-31T22:35:13Z",
+    "fetchedAt": "2027-01-01T04:13:38.745Z"
   }
 ]
